@@ -7,7 +7,7 @@ import Moviepage from './pages/Moviepage';
 import SignIn from './pages/SignIn';
 import SignUp from './pages/SignUp';
 import {Toaster} from 'react-hot-toast';
-import { useAuthStore } from './store/authStore';
+import { useAuthStore } from './store/authstore';
 import AIRecommendations from './pages/AIRecommendations';
 
 
