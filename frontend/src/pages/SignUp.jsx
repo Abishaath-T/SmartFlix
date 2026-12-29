@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from 'react';
 import { useNavigate } from 'react-router';
-import { useAuthStore } from '../store/authstore';
+import { useAuthStore } from '../store/authStore';
 
 
 const SignUp = () => {
