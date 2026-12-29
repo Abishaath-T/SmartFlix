@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router';
-import { useAuthStore } from '../store/authstore';
 import toast from 'react-hot-toast';
+import { useAuthStore } from '../store/authStore';
 
 const SignIn = () => {
 

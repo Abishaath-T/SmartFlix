@@ -2,7 +2,7 @@ import { HelpCircle, LogOut, Search, Settings } from "lucide-react";
 import React, { useState } from "react";
 import Logo from "../assets/logo.png";
 import { Link } from "react-router";
-import { useAuthStore } from "../store/authstore";
+import { useAuthStore } from "../store/authStore";
 //import "logo.png" from assets folder and call it Logo
 import {toast} from "react-hot-toast"
 
